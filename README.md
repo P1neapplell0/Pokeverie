@@ -1,6 +1,6 @@
 # 🌍 Help Translate Pokéverie
 
-Thank you for helping players experience Pokéverie in their own language. Contributions are welcome, from a single awkward line of dialogue to an entire locale.
+First and foremost, I want to extend my deepest gratitude to every contributor who's willing to help translate this modpack. Your efforts are what make this project accessible to players worldwide, breaking down language barriers and bringing our community closer together.
 
 ## 📝 Where to Translate
 
