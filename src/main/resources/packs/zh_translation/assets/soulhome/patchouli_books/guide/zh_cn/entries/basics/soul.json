@@ -1,0 +1,17 @@
+{
+  "advancement": "soulhome:main/obtained_soul_key",
+  "category": "soulhome:basics",
+  "icon": "soulhome:guide",
+  "name": "灵魂空间",
+  "pages": [
+    {
+      "type": "text",
+      "text": "哇！欢迎来到你的灵魂空间。$(p)有点空，对吧？我很好奇这说明了你什么，嗯。$(p)目前这就是模组的全部内容。请期待后续更新：届时你将能建造多方块结构，为自己提供增益。"
+    }
+  ],
+  "priority": false,
+  "read_by_default": false,
+  "secret": false,
+  "sortnum": 4,
+  "turnin": "soulhome:main/entered_soul_dimension"
+}

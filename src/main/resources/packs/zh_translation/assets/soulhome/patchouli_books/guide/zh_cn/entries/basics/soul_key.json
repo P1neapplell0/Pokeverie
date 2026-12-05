@@ -1,0 +1,27 @@
+{
+  "advancement": "soulhome:main/obtained_soul_key",
+  "category": "soulhome:basics",
+  "icon": "soulhome:soulkey",
+  "name": "灵魂钥匙",
+  "pages": [
+    {
+      "type": "text",
+      "text": "嘿，干得漂亮！你已经获得了本模组的核心物品。现在只要长按 [$(k:use)]，便能进入自己的灵魂空间。蓄力时，你会看到脚下出现不断扩大的粒子圆圈。"
+    },
+    {
+      "type": "text",
+      "text": "完整长按 [$(k:use)] 后，只有钥匙使用者会被传送到自己的灵魂空间，附近的玩家、生物和其他实体不会受到影响。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "soulhome:soulkey",
+      "text": "只需要少量铁和一颗末影珍珠。",
+      "title": "灵魂钥匙"
+    }
+  ],
+  "priority": false,
+  "read_by_default": false,
+  "secret": false,
+  "sortnum": 3,
+  "turnin": "soulhome:main/obtained_soul_key"
+}

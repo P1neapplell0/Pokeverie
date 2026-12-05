@@ -1,0 +1,23 @@
+{
+  "advancement": "soulhome:main/obtained_soul_key",
+  "category": "soulhome:basics",
+  "icon": "soulhome:personal_soulkey",
+  "name": "绑定的灵魂钥匙",
+  "pages": [
+    {
+      "type": "text",
+      "text": "绑定的灵魂钥匙会记录指定玩家的灵魂空间。$(p)$(p)和普通钥匙一样，完整长按 [$(k:use)] 后，只有钥匙使用者会被传送到这把钥匙所绑定的灵魂空间。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "soulhome:personal_soulkey",
+      "text": "与普通钥匙相似，只是这里要用末影之眼。",
+      "title": "灵魂钥匙"
+    }
+  ],
+  "priority": false,
+  "read_by_default": false,
+  "secret": false,
+  "sortnum": 3,
+  "turnin": "soulhome:main/obtained_soul_key"
+}

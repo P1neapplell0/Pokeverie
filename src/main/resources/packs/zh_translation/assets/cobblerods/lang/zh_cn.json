@@ -1,0 +1,10 @@
+{
+"tooltip.cobblerods.bait_save": "鱼饵不消耗几率：%s%%",
+"tooltip.cobblerods.bite_time": "咬钩时间倍率：%s",
+"tooltip.cobblerods.bonuses_header": "CobbleRods 加成：",
+"tooltip.cobblerods.item_loot_luck": "物品战利品幸运值：%s",
+"tooltip.cobblerods.item_loot_rolls": "物品战利品次数：+%s",
+"tooltip.cobblerods.pokemon_chance": "宝可梦几率：+%s%%",
+"tooltip.cobblerods.rarity_tier": "稀有度等级：+%s",
+"tooltip.cobblerods.shift_for_bonuses": "按住 Shift 查看加成"
+}

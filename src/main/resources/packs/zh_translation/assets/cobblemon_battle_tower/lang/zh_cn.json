@@ -1,0 +1,8 @@
+{
+"battletower.command.tasks.reset.failed": "重置任务失败：%s",
+"battletower.command.tasks.reset.none": "没有符合重置条件的已完成或已领取的对战塔任务。",
+"battletower.command.tasks.reset.player": "你已完成的对战塔任务已被重置（%d 个任务）。",
+"battletower.command.tasks.reset.player_required": "从控制台运行此命令时需要指定玩家目标。",
+"battletower.command.tasks.reset.self": "已重置你已完成的对战塔任务。",
+"battletower.command.tasks.reset.target": "已为 %s 重置 %d 个已完成的对战塔任务。"
+}

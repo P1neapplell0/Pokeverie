@@ -1,0 +1,10 @@
+{
+  "message.charta.undo": "撤销上一步操作",
+  "message.charta.hint": "给你一个提示",
+  "message.charta.moves": "%s 步",
+  "message.charta.move_card_from_tableau_to_foundation": "将 %s 从牌列移动到基础牌堆。",
+  "message.charta.move_card_from_waste_to_foundation": "将 %s 从废牌堆移动到基础牌堆。",
+  "message.charta.move_card_from_tableau_to_tableau": "将 %s 从一个牌列移动到另一个牌列。",
+  "message.charta.move_card_from_waste_to_tableau": "将 %s 从废牌堆移动到牌列。",
+  "message.charta.no_moves_available": "没有可用的移动。尝试抽取一张新牌。"
+}

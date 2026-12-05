@@ -1,0 +1,23 @@
+{
+"colourFamily.armourers_workshop.minecraft": "Minecraft",
+"colourFamily.armourers_workshop.shades": "阴影",
+"commands.armourers_workshop.armourers.error.notFoundSkin": "无法找到皮肤文件 '%s'",
+"documentType.armourers_workshop.category": "%s - %s",
+"documentType.armourers_workshop.node": "%s - %s",
+"exception.armourers_workshop.load.notSupportContent": "盔甲匠无法加载高级皮肤。",
+"inventory.armourers_workshop.armourer.displaySettings.label.textureModel": "模型类型：",
+"inventory.armourers_workshop.armourer.displaySettings.textureModel.slim": "纤细",
+"inventory.armourers_workshop.armourer.displaySettings.textureModel.wide": "宽型",
+"inventory.armourers_workshop.armourer.displaySettings.textureSource.url": "URL",
+"inventory.armourers_workshop.skin-library-global.upload.error.notPermission": "你没有权限将此服务器中的皮肤上传到全局皮肤库。",
+"inventory.armourers_workshop.skin-library-global.upload.error.notSkin": "找不到该皮肤！",
+"inventory.armourers_workshop.skin-library-global.upload.error.notSkinName": "皮肤名称为空！",
+"inventory.armourers_workshop.skin-library-global.upload.error.notSupported": "不支持该皮肤！",
+"inventory.armourers_workshop.wardrobe.man_extras.label.noGravity": "无重力？",
+"inventory.armourers_workshop.wardrobe.man_texture.textureModel.slim": "纤细",
+"inventory.armourers_workshop.wardrobe.man_texture.textureModel.wide": "宽型",
+"inventory.armourers_workshop.wardrobe.man_texture.textureSource.url": "URL",
+"item.armourers_workshop.rollover.flavour": "§5§o%s",
+"item.armourers_workshop.skin.name": "%s 皮肤",
+"item.armourers_workshop.skin.name.unknown": "未知皮肤"
+}

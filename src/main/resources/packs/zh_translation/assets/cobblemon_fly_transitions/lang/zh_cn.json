@@ -1,0 +1,6 @@
+{
+  "message.cobblemon_fly_transitions.no_flying_pokemon": "\u4f60\u7684\u961f\u4f0d\u4e2d\u9700\u8981\u6709\u4e00\u53ea\u517c\u5bb9\u98de\u7a7a\u7684 Pok\u00e9mon \u624d\u80fd\u4f7f\u7528\u6b64\u4f20\u9001\u3002",
+  "message.cobblemon_fly_transitions.no_available_flying_pokemon": "\u4f60\u7684\u961f\u4f0d\u4e2d\u9700\u8981\u6709\u4e00\u53ea\u672a\u7015\u6b7b\u4e14\u517c\u5bb9\u98de\u7a7a\u7684 Pok\u00e9mon \u624d\u80fd\u4f7f\u7528\u6b64\u4f20\u9001\u3002",
+  "commands.cobblemon_fly_transitions.reload.success": "Cobblemon Fly Transitions \u670d\u52a1\u5668\u914d\u7f6e\u5df2\u91cd\u65b0\u52a0\u8f7d\u3002",
+  "commands.cobblemon_fly_transitions.reload.failure": "\u65e0\u6cd5\u91cd\u65b0\u52a0\u8f7d Cobblemon Fly Transitions \u670d\u52a1\u5668\u914d\u7f6e\u3002"
+}

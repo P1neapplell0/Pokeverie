@@ -1,0 +1,7 @@
+{
+  "item.mega_showdown.likos_pendant": "요요의 펜던트",
+  "item.mega_showdown.may_pendant_awakened": "요요의 펜던트",
+  "msg.pokeverie.may_pendant_ready": "요요의 펜던트 충전이 완료되어 소환용 펜던트가 되었습니다. 손에 들고 우클릭하면 하나를 소모하여 테라파고스를 소환합니다.",
+  "tooltip.mega_showdown.likos_pendant.tooltip": "충전이 완료되면 소환용 펜던트가 됩니다. 손에 들고 우클릭하면 테라파고스를 소환합니다.",
+  "tooltip.pokeverie.may_pendant_awakened": "우클릭하여 테라파고스 소환"
+}

@@ -1,0 +1,17 @@
+{
+"description.config.wover.client.general.check_for_new_versions": "WorldWeaver 内置一个简易的版本更新检测器，它可以在我们的模组有新的更新时通知您。为此，我们需要从我们的其中一个 Web 服务器中读取资源。为了处理这样的请求，您的 IP 地址（我们需要知道把响应发送到哪里）以及 Minecraft 版本（以便我们可以选择正确的模组版本）会一并发送到我们的服务器。我们绝不会出于其他目的使用或处理传输的数据，但出于法律原因，这些数据必须存储在我们的日志文件中 4 周。",
+"description.config.wover.client.general.force_betterx_world_type": "世界类型决定了世界的生成方式。在大多数情况下，BetterX 应保持为默认值（您可以在世界创建界面中随时更改类型）。此类型针对数据包、我们的模组以及其他 NeoForge 模组之间的兼容性进行了最大优化。它还为 BetterNether 和 BetterEnd 提供了一些独特的功能。除非您有充分的理由，否则不应禁用此选项！",
+"description.config.wover.client.loading.disable_experimental_warning": "只要您的世界未使用原版版本设置，就会出现此警告界面。这种情况可能发生在您以预览版启动世界时，也可能在使用模组更改世界创建方式时出现。如果启用此选项，则在加载现有世界时跳过此警告。创建新世界时，它仍会作为提醒显示。",
+"title.config.wover.client.general.check_for_new_versions": "检查新版本并通知",
+"title.config.wover.client.general.force_betterx_world_type": "新世界默认使用 BetterX 世界类型",
+"title.config.wover.client.loading.disable_experimental_warning": "隐藏实验性警告",
+"warning.config.wover.client.general.force_betterx_world_type": "您很可能希望启用此选项。\n",
+"wover.updates.curseforge_link": "[CurseForge]",
+"wover.updates.description": "一些已安装的模组已过时。我们会不断改进和扩展我们的内容，并提供重要的错误修复。\n请考虑使用下方提供的链接更新您的模组。",
+"wover.updates.disable_check": "关闭更新检查",
+"wover.updates.download_link": "下载",
+"wover.updates.modrinth_link": "[Modrinth]",
+"wover.updates.title": "模组更新",
+"wover.welcome.description": "...我们非常衷心地**感谢您**下载并游玩我们的模组。我们希望您和我们一样喜欢它们。\n\n在开始之前，我们还需要设置一些东西，所以请继续阅读下面这些无聊的内容。",
+"wover.welcome.title": "欢迎来到 "
+}

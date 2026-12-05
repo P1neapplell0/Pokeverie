@@ -1,0 +1,29 @@
+{
+  "category": "soulhome:basics",
+  "icon": "soulhome:guide",
+  "name": "欢迎",
+  "pages": [
+    {
+      "type": "text",
+      "text": "嘿，感谢体验这个模组！这个模组源于我对 $(item)Spectre Key$(0)（来自 $(thing)RandomThings$(0)）的喜爱。能够前往不同维度中的安全区域并自由返回，这个构想十分吸引人。"
+    },
+    {
+      "type": "text",
+      "text": "当前版本的 SoulHome 很基础，并且有意降低了上手门槛。$(p)不过，未来版本会带来一些令人兴奋的内容，希望你能继续关注！"
+    },
+    {
+      "type": "text",
+      "text": "如果你仍不清楚从哪里开始，这本书（以及进度）将帮助你找到下一步。每完成一项进度，书中便会解锁新的条目。$(p)$(p)不过现在，先给你一条提示："
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "soulhome:soulkey",
+      "text": "只需要少量铁和一颗末影珍珠。",
+      "title": "灵魂钥匙"
+    }
+  ],
+  "priority": true,
+  "read_by_default": false,
+  "secret": false,
+  "sortnum": -10
+}

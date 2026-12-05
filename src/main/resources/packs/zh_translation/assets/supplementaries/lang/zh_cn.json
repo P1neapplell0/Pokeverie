@@ -1,0 +1,11 @@
+{
+"supplementaries.configuration.plunderer.naval_raid_chance": "海上突袭概率",
+"supplementaries.configuration.plunderer.naval_raid_chance.description": "袭击波次生成在村庄附近的宽阔水域而非陆地上的概率。此类波次会乘船而来，由海盗掠夺者掌舵，他们会取代部分波次中的掠夺者；其余成员在水中随船前进，待有空位时再登船。设为 0 可禁用。",
+"supplementaries.configuration.plunderer.naval_raid_plunderer_chance": "海上突袭海盗掠夺者概率",
+"supplementaries.configuration.plunderer.naval_raid_plunderer_chance.description": "海上突袭波次中的掠夺者被替换为海盗掠夺者的概率。设为 1 将全部替换。",
+"supplementaries.display_source.weather": "天气",
+"supplementaries.display_source.weather.clear": "晴朗",
+"supplementaries.display_source.weather.rain": "下雨",
+"supplementaries.display_source.weather.thunder": "雷暴",
+"supplementaries.display_source.weather.wind_charged": "有风"
+}

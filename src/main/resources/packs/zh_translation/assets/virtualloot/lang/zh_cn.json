@@ -1,0 +1,6 @@
+{
+"block.virtualloot.virtual_pasture": "虚拟牧场",
+"container.virtualloot.virtual_pasture": "虚拟牧场",
+"itemGroup.virtualloot": "Cobblemon 虚拟战利品",
+"virtualloot.msg.pasture_loot_button.tooltip": "开关虚拟战利品"
+}

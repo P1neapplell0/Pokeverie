@@ -1,0 +1,7 @@
+{
+  "item.mega_showdown.likos_pendant": "小瑶のペンダント",
+  "item.mega_showdown.may_pendant_awakened": "小瑶のペンダント",
+  "msg.pokeverie.may_pendant_ready": "小瑶のペンダントの充電が完了し、召喚用のペンダントになりました。手に持って右クリックすると1個を消費してテラパゴスを召喚します。",
+  "tooltip.mega_showdown.likos_pendant.tooltip": "充電が完了すると召喚用のペンダントになります。手に持って右クリックするとテラパゴスを召喚します。",
+  "tooltip.pokeverie.may_pendant_awakened": "右クリックでテラパゴスを召喚"
+}

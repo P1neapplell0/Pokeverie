@@ -1,0 +1,14 @@
+{
+"chloride.particles.list": "粒子列表",
+"chloride.particles.list.search": "搜索粒子……",
+"chloride.settings.chloride": "Chloride 设置",
+"chloride.settings.coming_soon": "即将推出！",
+"chloride.settings.populi": "Populi 设置",
+"chloride.settings.textrue": "TexTrue 风格设置",
+"chloride.world.clouds.height.desc.__COMMENT": "“RAISES CLOUD HEIGHT”应替换为你语言中的某个本地笑话、梗或有趣内容。",
+"chloride.world.far_skybox.desc": "防止在极低渲染距离下天空盒被裁剪。\n强制启用原版在 32 个区块处使用的天空远平面。",
+"chloride.world.far_skybox.title": "远景天空盒",
+"chloride.world.void_horizon.desc": "黑暗虚空平面开始渲染的 Y 高度。\n63 保持原版行为；设为 -64 可在海平面以下移除半暗的天空（如同超平坦世界）",
+"chloride.world.void_horizon.title": "虚空地平线高度",
+"chloride.world.void_horizon.vanilla": "原版"
+}

@@ -1,0 +1,12 @@
+{
+"screen.raidcinematic.team.boss_label": "突袭首领",
+"screen.raidcinematic.team.leave": "离开",
+"screen.raidcinematic.team.players": "玩家 %s/%s",
+"screen.raidcinematic.team.rules.lives": "允许 %s 次濒死",
+"screen.raidcinematic.team.rules.lives_shared": "允许 %s 次濒死（共享）",
+"screen.raidcinematic.team.rules.party": "最多 %s 只宝可梦",
+"screen.raidcinematic.team.select": "选择你的队伍",
+"screen.raidcinematic.team.start": "开始突袭",
+"screen.raidcinematic.team.tiers": "层级",
+"screen.raidcinematic.team.title": "准备突袭"
+}

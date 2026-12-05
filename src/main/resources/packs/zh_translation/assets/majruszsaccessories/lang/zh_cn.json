@@ -1,0 +1,13 @@
+{
+"advancements.majruszsaccessories.booster_nice.description": "在任意饰品上获得 69% 的效率加成",
+"advancements.majruszsaccessories.booster_nice.title": "妙啊",
+"item.majruszsaccessories.gambling_card": "赌博卡",
+"item.majruszsaccessories.removal_card": "移除卡",
+"item.majruszsaccessories.reverse_card": "反转卡",
+"majruszsaccessories.bonuses.extra_fishing_treasure": "钓鱼时有%1$s概率获得额外宝藏",
+"majruszsaccessories.cards.negate": "抵消效率加成。",
+"majruszsaccessories.cards.redraw": "重新随机效率加成。",
+"majruszsaccessories.cards.remove": "返还已应用的饰品配件。",
+"majruszsaccessories.update_available": "发现可用的模组新版本：",
+"majruszsaccessories.update_versions": "%1$s（当前：%2$s）"
+}

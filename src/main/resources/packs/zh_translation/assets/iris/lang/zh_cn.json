@@ -1,0 +1,8 @@
+{
+"iris.keybind.wireframe": "线框模式（仅限单人游戏）",
+"iris.load.failure.generic": "Iris 在尝试加载着色器时遇到问题，请将此问题报告给 Iris 开发者。 ",
+"iris.load.failure.shader": "着色器包加载失败！请将错误报告给着色器开发者。 ",
+"iris.shaders.debug.restartNoDebug": "已启用着色器调试；NeoForge 不支持 OpenGL 调试。",
+"options.iris.colorSpace": "色彩空间",
+"options.iris.colorSpace.sodium_tooltip": "屏幕要转换到的色彩空间。在着色器包的基础上生效。如果不确定，请使用 SRGB。"
+}

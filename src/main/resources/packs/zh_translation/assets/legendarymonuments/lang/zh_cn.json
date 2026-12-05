@@ -1,0 +1,8 @@
+{
+  "biome.legendarymonuments.hall_of_origin_world_biome": "起源大厅",
+  "biome.legendarymonuments.reawakening_sanctum_biome": "复苏圣所",
+  "entity.legendarymonuments.distortion_portal": "反转世界传送门",
+  "entity.legendarymonuments:distortion_portal": "反转世界传送门",
+  "item.legendarymonuments.distortion_portal": "反转世界传送门",
+  "item.legendarymonuments.medallion_of_renewal.tooltip": "传说遗迹留下的古老信物。"
+}

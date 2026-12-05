@@ -1,0 +1,11 @@
+{
+"tim_core.bits.someone_else": "其他人",
+"tim_core.buckets.common": "常见",
+"tim_core.buckets.rare": "稀有",
+"tim_core.buckets.ultra_rare": "超稀有",
+"tim_core.buckets.uncommon": "不常见",
+"tim_core.buckets.unknown": "未知分档",
+"tim_core.feedback.reserved": "该 %1$s 已为 %2$s 保留。",
+"tim_core.result.failure": "失败",
+"tim_core.result.success": "成功"
+}

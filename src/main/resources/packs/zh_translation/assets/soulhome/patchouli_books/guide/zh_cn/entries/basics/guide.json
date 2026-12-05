@@ -1,0 +1,19 @@
+{
+  "category": "soulhome:basics",
+  "icon": "soulhome:guide",
+  "name": "指南",
+  "pages": [
+    {
+      "type": "text",
+      "text": "你的模组全方位指南！目前的内容还不算多，但后续版本将允许你在灵魂空间内建造结构，从而在空间外获得增益。"
+    },
+    {
+      "type": "text",
+      "text": "例如，按特定多方块结构搭建农场，或许能让你从每份食物中获得更多饱和度。又或者，建造一座军械库来提高盔甲韧性。不过目前，模组里只有 $(l:soulhome:category.basics/entry.soul_key)$(item)灵魂钥匙$(0) $(/l)"
+    }
+  ],
+  "priority": false,
+  "read_by_default": false,
+  "secret": false,
+  "sortnum": 2
+}

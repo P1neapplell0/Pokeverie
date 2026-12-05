@@ -1,0 +1,14 @@
+{
+"cobblemon_hug.message.already_hugging": "你已经在拥抱一只宝可梦了。",
+"cobblemon_hug.message.cooldown": "你的宝可梦在下次拥抱前需要休息一下。",
+"cobblemon_hug.message.fainted": "让这只宝可梦恢复后再拥抱它。",
+"cobblemon_hug.message.friendship_gained": "%1$s 很享受这次拥抱！亲密度 +%2$s",
+"cobblemon_hug.message.hug_complete": "%1$s 很享受与你相处的时光。",
+"cobblemon_hug.message.no_room": "这里没有足够的安全空间来拥抱。",
+"cobblemon_hug.message.not_owner": "只有这只宝可梦的训练师才能拥抱它。",
+"cobblemon_hug.message.pokemon_busy": "那只宝可梦现在正忙。",
+"cobblemon_hug.message.pokemon_gone": "那只宝可梦已经离开了。",
+"cobblemon_hug.message.too_far": "拥抱前请再靠近一点。",
+"cobblemon_hug.message.wild": "这只野生宝可梦还不够信任你。",
+"cobblemon_hug.ui.hug": "拥抱"
+}

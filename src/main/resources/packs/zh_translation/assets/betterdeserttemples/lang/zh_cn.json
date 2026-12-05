@@ -1,0 +1,15 @@
+{
+"Use /locate structure betterdeserttemples:desert_temple instead!": "请改用 /locate structure betterdeserttemples:desert_temple！",
+"betterdeserttemples.advancements.root.description": "在沙漠深处的某个地方……",
+"betterdeserttemples.advancements.root.title": "YUNG's 更好的沙漠神殿",
+"betterdeserttemples.advancements.temple_clear.description": "击杀法老，让神殿摆脱他的诅咒",
+"betterdeserttemples.advancements.temple_clear.title": "永恒沉睡",
+"betterdeserttemples.advancements.temple_entry.description": "发现一座更好的沙漠神殿",
+"betterdeserttemples.advancements.temple_entry.title": "远古陵墓",
+"text.autoconfig.betterdeserttemples-fabric-1_21.option.general.applyMiningFatigue": "施加挖掘疲劳",
+"text.autoconfig.betterdeserttemples-fabric-1_21.option.general.applyMiningFatigue.@Tooltip[0]": "是否对身处神殿中的玩家施加挖掘疲劳",
+"text.autoconfig.betterdeserttemples-fabric-1_21.option.general.applyMiningFatigue.@Tooltip[1]": "如果该神殿尚未被通关。",
+"text.autoconfig.betterdeserttemples-fabric-1_21.option.general.disableVanillaPyramids": "禁用原版沙漠神殿",
+"text.autoconfig.betterdeserttemples-fabric-1_21.option.general.disableVanillaPyramids.@Tooltip": "是否禁用原版沙漠神殿。",
+"text.autoconfig.betterdeserttemples-fabric-1_21.title": "YUNG's 更好的沙漠神殿"
+}
